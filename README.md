@@ -28,7 +28,7 @@
 
 | ID | Defect | Description  | Priority |
 | :--- | :--- | :--- | :--- |
-| **DF-01** | **Product not chosen - system hangs** | The submit button is not blocked if no article is chosen by customer, so customer can submit order with "no produt". System hangs | High |
+| **DF-01** | **Product not chosen - system hangs** | The submit button is not blocked if no article is chosen by customer, so customer can submit order with "no product". System hangs | High |
 ## 4. Product Backlog   (TBD)
 
 The following features are scoped for upcoming iterations to improve user experience, security, and administrative efficiency:
