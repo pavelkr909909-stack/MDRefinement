@@ -43,4 +43,4 @@ The following features are scoped for upcoming iterations to improve user experi
 | **BL-06** | **Admin Client Management UI** | Build a dedicated HTML administration form allowing admins to register and onboard new clients without requiring direct SQL database access. | Low | 
 | **BL-07** | **Add EDIFAC electronic invoice for order** | Add a button that will generate EDIFACT invoice for the order | Low |
 | **BL-08** | **Add manager interface with price input** | Add a page with GUI for manager, that will have function "change price of the article" | Low |
-| **BL-09** | **Add on manager page function adding article** | On manager page, add a set of contols that will make possible to add article| Low |
+| **BL-09** | **Add possibilty for manager to add new article** | On manager page, add a set of controls that will make possible to add article| Low |
